@@ -157,7 +157,7 @@ If you're interested in Ruby, Rails, open source, or web development, feel free 
 
 🛠️ **RailsWork:** [railswork.eu](https://railswork.eu)
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+💼 **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/manuel-gon%C3%A7alves-baa539153/))
 
 ---
 
