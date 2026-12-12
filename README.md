@@ -155,8 +155,6 @@ I use GitHub to:
 
 If you're interested in Ruby, Rails, open source, or web development, feel free to connect.
 
-🌐 **Website:** [manuelwebdev.pt](https://manuelwebdev.pt)
-
 ⏱️ **Mood Logger:** [moodlogger.online](https://moodlogger.online)
 
 💎 **RubyGuild:** [rubyguild.online](https://rubyguild.online)
