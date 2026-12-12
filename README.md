@@ -12,36 +12,52 @@ I like taking an idea, turning it into a working application, and improving it a
 
 ## 🚀 What I'm Working On
 
-### 🛡️ RubyGuild
+### ⏱️ Mood Logger
 
-**[RubyGuild](https://rubyguild.online)** is a community project for people interested in Ruby and Ruby on Rails.
+**[moodlogger.online](https://moodlogger.online)** is a planner and time tracker for freelancers and small studios with several clients. It's live, in English and Portuguese.
 
-It's also one of my main projects for learning and demonstrating my development skills.
+* 🗓️ Daily timeline, kanban boards and habits
+* ⏱️ A timer on every task, with planned vs tracked time
+* 💶 Hours per client, each with their own rate and currency, exported to PDF or CSV
+* 🧾 Quotes estimated from past work
+* 👥 Teams with shared clients, roles, comments and live notifications
+* 🙂 Optional mood tracking
 
-> Learn Ruby. Build things. Share knowledge.
-
-**Currently working on:**
-
-* 📝 Articles and technical posts
-* 📚 Guides for Ruby/Rails developers
-* 💬 Community features
-* 👤 User accounts
-* 💼 Work and volunteering listings
-* 🔧 New Rails features
+**Built with:** Rails 8.1, Hotwire, PostgreSQL, Redis and Sidekiq
 
 ---
 
-### 🌐 RailsWork
+### 📝 Solo CMS
 
-**[RailsWork](https://railswork.eu)** is a project focused on Ruby on Rails development, resources, and services.
+A small content management system built with Rails 8, for blogs and small business sites.
 
-I'm using it to experiment with:
+* ✍️ Posts and pages with drafts and scheduled publishing
+* 🧱 A page builder made of ordered sections
+* 🎨 Switchable themes, each with its own pages, posts and navigation
+* 🌍 Public site and admin area in English and Portuguese
 
-* Ruby on Rails
-* SEO
-* Content
-* Freelancing
-* Web development services
+The newest theme is a developer blog made for **[railswork.eu](https://railswork.eu)**, my own site. Next step: moving the site onto Solo CMS.
+
+**Built with:** Rails 8.1, Hotwire, Tailwind CSS, SQLite and Solid Queue
+
+---
+
+### ⚔️ A Ascensão de Brutus: O Defensor de Lusitânia
+
+A 2D turn-based RPG set in Lusitania, built with **DragonRuby**. It's in early development, and you can play the current build in the browser.
+
+* 🥊 Turn-based combat with timing minigames for attacking and defending
+* 🏟️ Arena Mode: waves of enemies, with perks and events along the way
+* 📖 Story Mode: the opening chapter, still in progress
+* 🌍 Playable in English and Portuguese
+
+🎮 **[Play it on itch.io](https://mrbowmanxd.itch.io/brutus)**
+
+---
+
+### 🛡️ RubyGuild
+
+**[RubyGuild](https://rubyguild.online)** is a community project for people interested in Ruby and Ruby on Rails, with articles, guides, and work and volunteering listings.
 
 ---
 
@@ -60,6 +76,8 @@ I'm using it to experiment with:
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge\&logo=rubyonrails\&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge\&logo=vuedotjs\&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
+![Hotwire](https://img.shields.io/badge/Hotwire-FFE801?style=for-the-badge\&logo=hotwire\&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
@@ -77,20 +95,6 @@ Some of my contributions include:
 * 🐛 Bug fixes, documentation, and small improvements across projects
 
 I'm particularly interested in contributing to **Ruby and Ruby on Rails** projects.
-
----
-
-## 🎮 Game Development
-
-I also experiment with game development.
-
-### ⚔️ A Ascensão de Brutus: O Defensor de Lusitânia
-
-A small game project built with **DragonRuby**.
-
-The project explores storytelling, game mechanics, and Portuguese-inspired themes.
-
-🎮 [Play it on itch.io](https://itch.io/)
 
 ---
 
@@ -153,11 +157,13 @@ If you're interested in Ruby, Rails, open source, or web development, feel free 
 
 🌐 **Website:** [manuelwebdev.pt](https://manuelwebdev.pt)
 
+⏱️ **Mood Logger:** [moodlogger.online](https://moodlogger.online)
+
 💎 **RubyGuild:** [rubyguild.online](https://rubyguild.online)
 
 🛠️ **RailsWork:** [railswork.eu](https://railswork.eu)
 
-💼 **LinkedIn:** [Connect with me]([https://www.linkedin.com/](https://www.linkedin.com/in/manuel-gon%C3%A7alves-baa539153/))
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/manuel-gon%C3%A7alves-567b44455/)
 
 ---
 
