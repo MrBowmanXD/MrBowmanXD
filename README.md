@@ -1,172 +1,51 @@
 # 👋 Hi, I'm Manuel
 
-### Junior Web Developer · Ruby on Rails · Open Source
+I'm a junior web developer from Lisbon, Portugal, working mostly with **Ruby on Rails**. I contribute to open-source Rails applications, mainly **Open Food Network** and **ShinyCMS**.
 
-I'm a web developer from Portugal who enjoys building things for the web, learning by doing, and contributing to open-source projects.
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=author%3AMrBowmanXD%20type%3Apr%20is%3Amerged%20-user%3AMrBowmanXD&label=merged%20pull%20requests&color=8250df)](https://github.com/search?q=author%3AMrBowmanXD+type%3Apr+is%3Amerged+-user%3AMrBowmanXD&type=pullrequests)
+[![Open pull requests](https://img.shields.io/github/issues-search?query=author%3AMrBowmanXD%20type%3Apr%20is%3Aopen%20-user%3AMrBowmanXD&label=open%20pull%20requests&color=1a7f37)](https://github.com/search?q=author%3AMrBowmanXD+type%3Apr+is%3Aopen+-user%3AMrBowmanXD&type=pullrequests)
 
-I'm currently focusing on **Ruby on Rails**, while continuing to work with **HTML, CSS, JavaScript, Git, Linux, and PostgreSQL**.
+## 🌱 Open source contributions
 
-I like taking an idea, turning it into a working application, and improving it along the way.
+### 🥕 [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork)
 
----
+A platform that connects suppliers, distributors and consumers to trade local produce. I work on the admin area and the checkout.
 
-## 🚀 What I'm Working On
+**In review**
 
-### ⏱️ Mood Logger
+* [#15175](https://github.com/openfoodfoundation/openfoodnetwork/pull/15175): keep the loading overlay visible until new products are shown on slow connections (Turbo)
+* [#15135](https://github.com/openfoodfoundation/openfoodnetwork/pull/15135): replace an AngularJS tag input with a Stimulus component on the payment method form
 
-**[moodlogger.online](https://moodlogger.online)** is a planner and time tracker for freelancers and small studios with several clients. It's live, in English and Portuguese.
+**Merged**
 
-* 🗓️ Daily timeline, kanban boards and habits
-* ⏱️ A timer on every task, with planned vs tracked time
-* 💶 Hours per client, each with their own rate and currency, exported to PDF or CSV
-* 🧾 Quotes estimated from past work
-* 👥 Teams with shared clients, roles, comments and live notifications
-* 🙂 Optional mood tracking
+* [#15117](https://github.com/openfoodfoundation/openfoodnetwork/pull/15117): explain how to change permissions when an enterprise relationship already exists
+* [#13009](https://github.com/openfoodfoundation/openfoodnetwork/pull/13009): preselect the default tax category when creating a product
+* [#12465](https://github.com/openfoodfoundation/openfoodnetwork/pull/12465): show line breaks in shipping and payment method descriptions at checkout
+* [#12443](https://github.com/openfoodfoundation/openfoodnetwork/pull/12443): remove conflicting "ready for" information from shipping methods at checkout
 
-**Built with:** Rails 8.1, Hotwire, PostgreSQL, Redis and Sidekiq
+[All my Open Food Network pull requests →](https://github.com/openfoodfoundation/openfoodnetwork/pulls?q=is%3Apr+author%3AMrBowmanXD)
 
----
+### 💎 [ShinyCMS](https://github.com/denny/ShinyCMS-ruby)
 
-### 📝 Solo CMS
+A CMS built with Ruby on Rails, with support for themes and plugins.
 
-A small content management system built with Rails 8, for blogs and small business sites.
+* 🌍 **Portuguese translation:** I [proposed it](https://github.com/denny/ShinyCMS-ruby/issues/2136), then translated the core plugin ([#2138](https://github.com/denny/ShinyCMS-ruby/pull/2138)) and others including Blog, Forms, News, Newsletters, Pages and Search
+* 🧪 **Test suite cleanup:** fixed RuboCop RSpec warnings across the plugins' specs ([#1975](https://github.com/denny/ShinyCMS-ruby/pull/1975), [#2130](https://github.com/denny/ShinyCMS-ruby/pull/2130))
+* 📚 **Documentation:** updated outdated commands in the install guide ([#2131](https://github.com/denny/ShinyCMS-ruby/pull/2131))
 
-* ✍️ Posts and pages with drafts and scheduled publishing
-* 🧱 A page builder made of ordered sections
-* 🎨 Switchable themes, each with its own pages, posts and navigation
-* 🌍 Public site and admin area in English and Portuguese
+[All my ShinyCMS pull requests →](https://github.com/denny/ShinyCMS-ruby/pulls?q=is%3Apr+author%3AMrBowmanXD)
 
-The newest theme is a developer blog made for **[railswork.eu](https://railswork.eu)**, my own site. Next step: moving the site onto Solo CMS.
+## 🧑‍💻 What I work with
 
-**Built with:** Rails 8.1, Hotwire, Tailwind CSS, SQLite and Solid Queue
+Ruby, Rails, Hotwire (Turbo and Stimulus), RSpec, JavaScript, PostgreSQL, Tailwind CSS, Git and Linux.
 
----
+## 🚀 My own projects
 
-### ⚔️ A Ascensão de Brutus: O Defensor de Lusitânia
+* ⏱️ **[Mood Logger](https://moodlogger.online)**: a planner and time tracker for freelancers and small studios
+* 🛡️ **[RubyGuild](https://rubyguild.online)**: a community site for people interested in Ruby and Rails
+* ⚔️ **[A Ascensão de Brutus](https://mrbowmanxd.itch.io/brutus)**: a turn-based RPG set in Lusitania, made with DragonRuby and playable in the browser
+* 📝 **Solo CMS**: a small Rails 8 CMS for blogs and small business sites
 
-A 2D turn-based RPG set in Lusitania, built with **DragonRuby**. It's in early development, and you can play the current build in the browser.
+## 🤝 Get in touch
 
-* 🥊 Turn-based combat with timing minigames for attacking and defending
-* 🏟️ Arena Mode: waves of enemies, with perks and events along the way
-* 📖 Story Mode: the opening chapter, still in progress
-* 🌍 Playable in English and Portuguese
-
-🎮 **[Play it on itch.io](https://mrbowmanxd.itch.io/brutus)**
-
----
-
-### 🛡️ RubyGuild
-
-**[RubyGuild](https://rubyguild.online)** is a community project for people interested in Ruby and Ruby on Rails, with articles, guides, and work and volunteering listings.
-
----
-
-## 🧑‍💻 Tech Stack
-
-### Languages
-
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge\&logo=ruby\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-
-### Frameworks & Tools
-
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge\&logo=rubyonrails\&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge\&logo=vuedotjs\&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge\&logo=angular\&logoColor=white)
-![Hotwire](https://img.shields.io/badge/Hotwire-FFE801?style=for-the-badge\&logo=hotwire\&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-
----
-
-## 🌱 Open Source
-
-I enjoy contributing to open-source projects and learning from real-world codebases.
-
-Some of my contributions include:
-
-* 🥕 **Open Food Network** — bug fixes and improvements
-* 💎 **ShinyCMS** — translations and RSpec fixes
-* 🐛 Bug fixes, documentation, and small improvements across projects
-
-I'm particularly interested in contributing to **Ruby and Ruby on Rails** projects.
-
----
-
-## 📚 Currently Learning
-
-```text
-Ruby
- └── Ruby on Rails
-      ├── PostgreSQL
-      ├── Hotwire
-      ├── Testing
-      ├── Authentication
-      └── API development
-
-Frontend
- ├── JavaScript
- ├── HTML
- ├── CSS
- └── Vue.js
-
-Developer Tools
- ├── Git
- ├── Linux
- └── GitHub
-```
-
-I'm especially interested in becoming stronger at **backend development with Rails** while maintaining solid frontend skills.
-
----
-
-## 🛠️ Things I Like Building
-
-* 🌐 Web applications
-* 💎 Ruby on Rails applications
-* 🔧 Small developer tools
-* 📝 Content and community platforms
-* 🤝 Open-source contributions
-* 🎮 Small games
-* 💡 Experimental projects
-
-I believe that **building projects is one of the best ways to learn.**
-
----
-
-## 📈 GitHub Activity
-
-I use GitHub to:
-
-* Build personal projects
-* Contribute to open source
-* Experiment with new technologies
-* Document what I'm learning
-* Improve my development skills
-
----
-
-## 🤝 Let's Connect
-
-If you're interested in Ruby, Rails, open source, or web development, feel free to connect.
-
-⏱️ **Mood Logger:** [moodlogger.online](https://moodlogger.online)
-
-💎 **RubyGuild:** [rubyguild.online](https://rubyguild.online)
-
-🛠️ **RailsWork:** [railswork.eu](https://railswork.eu)
-
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/manuel-gon%C3%A7alves-567b44455/)
-
----
-
-### 💭
-
-> **Build. Break. Learn. Build again.**
-
-Thanks for stopping by! 👋
+Working on a Ruby or Rails project that could use a contributor? Message me on [LinkedIn](https://www.linkedin.com/in/manuel-gon%C3%A7alves-567b44455/) or visit [railswork.eu](https://railswork.eu).
