@@ -13,6 +13,10 @@ A platform that connects suppliers, distributors and consumers to trade local pr
 
 **In review**
 
+* [#15197](https://github.com/openfoodfoundation/openfoodnetwork/pull/15197): keep the selected tax category when creating an order adjustment fails
+* [#15190](https://github.com/openfoodfoundation/openfoodnetwork/pull/15190): only list customers of managed enterprises in the customers API
+* [#15187](https://github.com/openfoodfoundation/openfoodnetwork/pull/15187): fix apostrophes in shop names in link previews
+* [#15186](https://github.com/openfoodfoundation/openfoodnetwork/pull/15186): fix a 500 error when saving an order adjustment with an invalid amount
 * [#15175](https://github.com/openfoodfoundation/openfoodnetwork/pull/15175): keep the loading overlay visible until new products are shown on slow connections (Turbo)
 * [#15135](https://github.com/openfoodfoundation/openfoodnetwork/pull/15135): replace an AngularJS tag input with a Stimulus component on the payment method form
 
@@ -29,7 +33,7 @@ A platform that connects suppliers, distributors and consumers to trade local pr
 
 A CMS built with Ruby on Rails, with support for themes and plugins.
 
-* 🌍 **Portuguese translation:** I [proposed it](https://github.com/denny/ShinyCMS-ruby/issues/2136), then translated the core plugin ([#2138](https://github.com/denny/ShinyCMS-ruby/pull/2138)) and others including Blog, Forms, News, Newsletters, Pages and Search
+* 🌍 **Portuguese translation:** I [proposed it](https://github.com/denny/ShinyCMS-ruby/issues/2136), then translated the core plugin ([#2138](https://github.com/denny/ShinyCMS-ruby/pull/2138)) and others including Blog, Forms, News, Newsletters, Pages, Search and, most recently, Shop ([#2480](https://github.com/denny/ShinyCMS-ruby/pull/2480))
 * 🧪 **Test suite cleanup:** fixed RuboCop RSpec warnings across the plugins' specs ([#1975](https://github.com/denny/ShinyCMS-ruby/pull/1975), [#2130](https://github.com/denny/ShinyCMS-ruby/pull/2130))
 * 📚 **Documentation:** updated outdated commands in the install guide ([#2131](https://github.com/denny/ShinyCMS-ruby/pull/2131))
 
